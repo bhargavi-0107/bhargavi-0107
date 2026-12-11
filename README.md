@@ -1,21 +1,109 @@
-# 💫 About Me:
-🔭 I’m currently working on<br>- Developing full-stack web applications.<br>- Practising coding and solving programming problems.<br><br>👯 I’m looking to collaborate on<br>- Web development and full-stack projects.<br>- Open-source contributions.<br>- Machine Learning and Python-based projects.<br>- Innovative projects that solve real-world problems.<br><br>🤝 I’m looking for help with<br>- Improving my backend development skills.<br>- Learning advanced JavaScript and modern web technologies.<br>- Understanding software development best practices.<br>- Building scalable and user-friendly applications.<br><br>🌱 I’m currently learning<br>- Data Structures and Algorithms.<br>- Java, Python and JavaScript.<br>- Machine Learning and Artificial Intelligence.<br>- Computer Vision and Image Processing.<br>- Database Management and Backend Development.<br><br>💬 Ask me about<br>- C, Python and Java programming.<br>- HTML, CSS and JavaScript.<br>- Data Structures and Algorithms.<br>- Machine Learning fundamentals.<br>- Computer Vision and Image Processing.<br>- My academic and personal projects.<br><br>⚡ Fun fact<br>- I believe every error is an opportunity to learn something new!<br>- I enjoy converting theoretical concepts into practical projects.<br>- I'm always curious to explore new technologies and improve my coding skills.<br><br>🎯 My Goal<br>To become a skilled software developer, gain practical industry experience, contribute to meaningful projects, and continuously grow as a developer.
+# 👋 Hey there! I'm Bhargavi
 
+### 💻 B.Tech CSE Student | Aspiring Full-Stack Developer | ML Enthusiast
 
-## 🌐 Socials:
-[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:bhargavidavuluri6@gmail.com) 
-
-# 💻 Tech Stack:
-![CSS3](https://img.shields.io/badge/css3-%231572B6.svg?style=for-the-badge&logo=css3&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![OpenCV](https://img.shields.io/badge/opencv-%23white.svg?style=for-the-badge&logo=opencv&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![TailwindCSS](https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![MongoDB](https://img.shields.io/badge/MongoDB-%234ea94b.svg?style=for-the-badge&logo=mongodb&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=bhargavi-0107&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=bhargavi-0107&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=bhargavi-0107&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-## 🏆 GitHub Trophies
-![](https://github-profile-trophy.vercel.app/?username=bhargavi-0107&theme=radical&no-frame=false&no-bg=false&margin-w=4)
+\<p align="center">
+&#x20; \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Web+Development;Exploring+Machine+Learning;Building+Projects+and+Learning+Every+Day](https://readme-typing-svg.demolab.com?font=Fira+Code\&size=22\&pause=1000\&color=8B5CF6\&center=true\&vCenter=true\&width=650\&lines=Welcome+to+my+GitHub+Profile!;Passionate+about+Web+Development;Exploring+Machine+Learning;Building+Projects+and+Learning+Every+Day)" />
+\</p>
 
 ---
-[![](https://komarev.com/ghpvc/?username=bhargavi-0107&icon=4&color=4)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+## 💫 About Me
+
+- 🎓 Currently pursuing **B.Tech in Computer Science and Engineering – 3rd Year**.
+- 🔭 Working on web development and personal projects.
+- 🌱 Exploring Full-Stack Development, Machine Learning and Artificial Intelligence.
+- 👯 Interested in collaborating on open-source and innovative projects.
+- 💡 Love solving problems and transforming ideas into practical applications.
+- 🎯 Goal: Become a skilled software developer and build impactful solutions.
+- ⚡ Fun fact: I believe every error is another opportunity to learn!
+
+---
+
+## 🚀 What I'm Currently Doing
+
+| Area             | My Focus                                |
+| ---------------- | --------------------------------------- |
+| 🔭 Working on    | Full-stack web applications             |
+| 🌱 Learning      | DSA, JavaScript, ML and AI              |
+| 👯 Collaboration | Open-source and development projects    |
+| 🤝 Improving     | Backend development and coding skills   |
+| 💬 Ask me about  | Python, C, Java, Web Development and ML |
+
+---
+
+## 💻 Tech Stack
+
+### Programming Languages
+
+\<p> \<img src="[https://skillicons.dev/icons?i=c,python,java,js](https://skillicons.dev/icons?i=c,python,java,js)" /> \</p>
+
+### Frontend Development
+
+\<p> \<img src="[https://skillicons.dev/icons?i=html,css,react,tailwind](https://skillicons.dev/icons?i=html,css,react,tailwind)" /> \</p>
+
+### Backend & Databases
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql](https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql)" />
+\</p>
+
+### Machine Learning & Tools
+
+\<p>
+\<img src="[https://skillicons.dev/icons?i=opencv,git,github,vscode,canva](https://skillicons.dev/icons?i=opencv,git,github,vscode,canva)" />
+\</p>
+
+**Libraries:** NumPy · Pandas · Matplotlib · SciPy · Scikit-learn
+
+---
+
+## 🌟 Featured Projects
+
+📚 **Study Vault**
+
+- A student notes-sharing platform.
+- Upload, download, save and explore study materials.
+- Technologies: HTML, CSS, JavaScript, Node.js, MongoDB.
+
+📊 **Student Placement Analysis**
+
+- Machine learning project exploring student placement prediction.
+- Technologies: Python, Pandas, Scikit-learn.
+
+🖼️ **Computer Vision Practice**
+
+- Image processing and transformation techniques.
+- Technologies: Python, OpenCV, NumPy.
+
+---
+
+## 📊 GitHub Statistics
+
+\<p align="center">   \<img height="165" src="[https://github-readme-stats.vercel.app/api?username=bhargavi-0107&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=bhargavi-0107\&show_icons=true\&theme=tokyonight\&hide_border=true)" />   \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavi-0107&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=bhargavi-0107\&layout=compact\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+\<p align="center">   \<img src="[https://streak-stats.demolab.com?user=bhargavi-0107&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=bhargavi-0107\&theme=tokyonight\&hide_border=true)" /> \</p>
+
+---
+
+## 🏆 GitHub Trophies
+
+\<p align="center">
+&#x20; \<img src="[https://github-profile-trophy.vercel.app/?username=bhargavi-0107&theme=tokyonight&no-frame=true&row=1&column=6](https://github-profile-trophy.vercel.app/?username=bhargavi-0107\&theme=tokyonight\&no-frame=true\&row=1\&column=6)" />
+\</p>
+
+---
+
+## 🌐 Connect With Me
+
+\<p align="center">   \<a href="mailto\:YOUR_EMAIL\@gmail.com">     \<img src="[https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white](https://img.shields.io/badge/Email-D14836?style=for-the-badge\&logo=gmail\&logoColor=white)" />   \</a>   \<a href="[https://github.com/bhargavi-0107](https://github.com/bhargavi-0107)">     \<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />   \</a>   \<a href="YOUR_LINKEDIN_URL">     \<img src="[https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />   \</a> \</p>
+
+---
+
+\<p align="center">
+&#x20; \<img src="[https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=gradient\&height=100\&section=footer)" />
+\</p>
+
+\<p align="center">
+&#x20; ✨ \<b>Thanks for visiting my profile! Keep learning, keep building.\</b> ✨
+\</p>
